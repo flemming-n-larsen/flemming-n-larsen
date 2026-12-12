@@ -38,7 +38,9 @@ My answer was [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale
 
 ## Plain Text as Code
 
-I wrote [*The Plain Text as Code Manifest*](https://github.com/Plain-Text-as-Code) to explain why I keep specifications, diagrams and design decisions as plain text alongside the code. That way, developers and AI agents can read the same files and trace how the design evolved.
+**I believe people and AI agents should be able to read and edit everything in a repository directly as plain text.** A text editor should be enough to change a specification, update a diagram or record a decision. Specialised tools can help visualise the result, but they should never be required to make the change.
+
+I wrote [*The Plain Text as Code Manifest*](https://github.com/Plain-Text-as-Code) to explain how I put this principle into practice.
 
 On Tank Royale, I use architecture decision records to capture why I made a choice, Structurizr DSL for C4 diagrams, and Mermaid for domain models. A change to the design can be reviewed in the same pull request as the implementation. A coding agent can read the reasoning behind an old decision before proposing a new one.
 
