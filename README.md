@@ -42,7 +42,7 @@ My answer was [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale
 
 I wrote [*The Plain Text as Code Manifest*](https://github.com/Plain-Text-as-Code) to explain how I put this principle into practice.
 
-On Tank Royale, I use architecture decision records to capture why I made a choice, Structurizr DSL for C4 diagrams, and Mermaid for domain models. A change to the design can be reviewed in the same pull request as the implementation. A coding agent can read the reasoning behind an old decision before proposing a new one.
+I write documentation in Markdown and embed diagrams using Mermaid. That makes them easy to preview on GitHub and in most IDEs that support coding agents. I only fall back to SVG when Mermaid can’t express what I need.
 
 I write about this approach on my [Architecture as Code blog](https://architecture-as-code.hashnode.dev/). There's also a [working example](https://github.com/flemming-n-larsen/architecture-as-code-example).
 
