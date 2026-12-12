@@ -1,76 +1,55 @@
-# Flemming N. Larsen: Biography
+# Flemming N. Larsen
 
-Flemming N. Larsen is a Principal Software Engineer with a focus on Agentic Engineering, Spec-Driven Development, and Architecture as Code. He graduated with a Master's degree in computer science (cand.scient.dat) from Aalborg University in 2001, and has been working professionally ever since. He has been programming since 1986. Over more than two decades his career has spanned embedded systems, telecom middleware, enterprise architecture, and cloud-native backend development, giving him an unusually broad foundation for someone who now works at the architecture and AI layer.
+**AI Developer · Principal Software Engineer · Open Source Developer · Author**
 
-### Where it started
+I've been programming since 1986. Today I work full-time as an AI developer, and I spend much of my spare time on AI development in my own open source projects. I build tools and workflows that help coding agents understand what we're trying to achieve and verify that the software they produce does what we asked for.
 
-In 1986, a Danish school introduced a class of sixth-graders to computing via a Butler machine from Regnecentralen, running COMAL with a custom Turtle language built on top of it. Flemming was one of those students. He liked it enough to get an access card so he could use the machine after school, often alone.
+I created [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale), have led development of [Robocode](https://github.com/robo-code/robocode) since 2006, and wrote [*Intent Engineering for Coding Agents*](https://intent-engineering-for-coding-agents.github.io/book/).
 
-One day he accidentally interrupted the Turtle program and saw COMAL underneath. He went to the library, read a book on COMAL 80, and wrote a circle routine to extend the teacher's Turtle program. His access card was confiscated. He was ten years old.
+## What I'm working on
 
-With no computer at home, he made do: a hand-me-down Lambda 8300, a ZX81 clone with a 16KB RAM expansion that reset the machine when touched, and no tape or disk drive, meaning every program had to be rebuilt from scratch. From there: a Sharp pocket PC, a Commodore VIC-20, then a Commodore 64, and finally an Amiga 500, where he wrote assembler. None of it was handed to him.
+A pull request can pass every test and still solve the wrong problem. When a coding agent writes both the implementation and the tests, the same misunderstanding can end up in both.
 
-### Robocode
+That's the problem behind my work on **intent engineering**. I want a reviewer to be able to trace a change back to the original request, see which decisions shaped it, and check what evidence we have that it works.
 
-Robocode is a programming game where you write the AI for a robot battle tank: you code it, then watch it fight. It was created by Mathew Nelson at IBM in 2001. When active development stopped in 2006, Flemming stepped up as lead developer and has driven the project ever since: 20 years of features, fixes, and Java version compatibility, version by version. It is a leisure project alongside his professional work, with no commercial involvement. He earns nothing from it.
+- [Cliewen](https://github.com/cliewen/cliewen) gives developers and coding agents a shared project memory. The next person or agent can pick up a decision and its rationale long after the conversation has ended.
+- [Cliewen for OpenSpec](https://github.com/cliewen-openspec/cliewen-openspec) brings those ideas into spec-driven development through configurable OpenSpec schemas.
+- [.principles](https://github.com/dot-principles) lets teams tell coding agents which engineering principles matter in a particular project.
 
-Working within the constraints of an active tournament community (RoboRumble, later LiteRumble) meant that determinism was non-negotiable and backwards compatibility was demanded. He built within those limits. And built well. But the architecture was never his to reshape.
+I'm also experimenting with automated pull request reviews. Two questions I want a reviewer to ask are *“What did we agree to that the code leaves out?”* and *“What did the code change that nobody asked for?”*
 
-Robocode Tank Royale is what he built when he finally had a blank canvas. Development began privately in 2010, while simultaneously maintaining classic Robocode for its community, and was made public in 2022. The core engineering challenge he had to solve piece by piece: how do you build a real-time game that works across all platforms and is straightforward to implement in any programming language? The answer was a protocol-based architecture over WebSockets: modular, language-agnostic, and platform-independent. Classic Robocode he considers legacy. Tank Royale is the platform's future.
+My longer-term goal is an **autonomous software factory**. I'm exploring how far a change can travel from a request to a verified release on its own, and how to recognise when an agent needs to stop and ask a human for a decision. As an engineer, I remain accountable for what I ship.
 
-> "This is my game and I have been using all my skills to develop it."
+## Robocode
 
-He is also the author of [The Book of Robocode](https://book.robocode.dev/), a guide covering both platforms. It was written because the community wiki was decaying and outside his control. If it is not in a repo you own, it will rot.
+In Robocode, you write the AI for a robot tank and watch it compete against other people's code. Mathew Nelson created the game at IBM in 2001. I took over as lead developer in 2006 and have maintained it in my spare time ever since.
 
-### Architecture as Code and Plain Text as Code
+Maintaining a game with an active tournament community teaches you a lot about backwards compatibility. A small change to the physics can alter the outcome of battles between bots written years ago. Players depend on the simulation being deterministic.
 
-Flemming is a formally educated computer scientist with certified IT architect qualifications (DISAC Foundation and Practitioner, 2014). In a field where many carry the architect title without ever having studied it, he actually trained for it. He does not find rigid architectural frameworks useful in practice. His actual tools are Structurizr C4, UML, and Mermaid, all as plain text. What defines his thinking is not the frameworks or tools. It is a philosophy he has been building and practising for years, grounded in real architectural training and two decades of backend systems in the Cloud with Kubernetes, primarily in Java and Kotlin.
+In 2010, I started working on a question of my own. **What would Robocode look like if you could write a bot in practically any language?**
 
-He believes that anything worth knowing about a system should live as plain text in version control. *Infrastructure as Code* proved the concept. *Architecture as Code* extends it. *Plain Text as Code* takes it all the way.
+My answer was [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale). A WebSocket protocol separates the game server from the bots, so they can run in different languages and on different platforms. I worked on it privately for twelve years before making it public in 2022.
 
-In practice this means: ADRs for decisions, C4 diagrams in Structurizr DSL for structure, domain models in Mermaid, specifications in plain text, all in the repository, versioned alongside the code. No Enterprise Architect licences. No PlantUML servers. No Confluence pages where documentation goes to die quietly.
+I also wrote [*The Book of Robocode*](https://book.robocode.dev/) to give both games a guide I could maintain alongside their development.
 
-> "If it's not in the repo, it doesn't exist. If it can't be versioned and read by an AI agent, it will rot."
+## Plain Text as Code
 
-He had been applying this approach on Robocode Tank Royale for over three years before writing about it publicly. He chose to publish rather than document internally because Confluence is where documentation goes to die. Writing for everyone forces the thinking to be real.
+Watching the Robocode community wiki slowly decay shaped how I document software. I want the knowledge needed to understand a system to live in version control alongside the code.
 
-The philosophy is documented in his [Plain Text as Code repository](https://github.com/Plain-Text-as-Code) and demonstrated in his [Architecture as Code example repository](https://github.com/flemming-n-larsen/architecture-as-code-example). He writes about it on his blog: [Architecture as Code](https://architecture-as-code.hashnode.dev/).
+On Tank Royale, I use architecture decision records to capture why I made a choice, Structurizr DSL for C4 diagrams, and Mermaid for domain models. A change to the design can be reviewed in the same pull request as the implementation. A coding agent can read the reasoning behind an old decision before proposing a new one.
 
-### Agentic Engineering
+I've written about this approach in [Plain Text as Code](https://github.com/Plain-Text-as-Code) and on my [Architecture as Code blog](https://architecture-as-code.hashnode.dev/). There's also a [working example](https://github.com/flemming-n-larsen/architecture-as-code-example).
 
-When agentic AI tools arrived on the desktop, with file access, CLI integration, and the ability to act rather than just respond, something shifted. After 40 years of programming, Flemming found he no longer had to write the code himself. The AI can do that. What it cannot do is architecture, data modelling, system design, or the judgement that comes from understanding a domain. That is where he works now.
+## Where it started
 
-This is not a retreat from engineering. It is a return to what engineering is actually for.
+In 1986, my school introduced us to programming on a Butler computer from Regnecentralen. Our teacher had built a Turtle language on top of COMAL. I got an access card so I could use the machine after school, often on my own.
 
-His position on how to work with AI is deliberate and opinionated. Spec-Driven Development is the foundation: write the specification first, covering the what, the why, and the acceptance criteria, before any implementation begins. The AI then works from that spec as a precise, reviewable contract. Human in the loop is not optional. Architecture, intent, and accountability remain with the engineer.
+One day I accidentally interrupted the Turtle program and discovered the COMAL code underneath. I borrowed a book on COMAL 80 from the library and added a routine to draw circles.
 
-This is the opposite of vibe coding. Vibe coding, prompting and iterating by intuition, has its place: quick prototypes, mock-ups, throwaway experiments. It has no place in production-grade software. The distinction matters, and he makes it explicitly.
+They took away my access card.
 
-> "Software development hasn't fundamentally changed. Developers have simply stopped writing production code."
+At home, I eventually got a second-hand Lambda 8300, a ZX81 clone with a 16 KB RAM expansion that reset the machine if I touched it. I had no way to save my programs, so I had to type them in again from scratch. A Sharp pocket computer, a VIC-20, a Commodore 64 and an Amiga 500 followed. By then I was writing assembly.
 
-Steering an AI agent effectively requires more than a prompt. It requires being explicit about what you value. That is the idea behind [.principles](https://github.com/.principles): a catalogue of 375 software engineering principles, organised as plain-text `.principles` files that tell an AI agent which subset of established practices matters in your specific context.
+I earned my master's degree in computer science at Aalborg University in 2001. Since then I've worked on embedded systems, telecom middleware, enterprise architecture and cloud-native backends, mostly in Java and Kotlin. I earned my DISAC Foundation and Practitioner certifications in IT architecture in 2014.
 
-> "The AI already knows everything. The question is: does it know what you care about?"
-
-He wrote this approach down in [*Intent Engineering for Coding Agents*](https://intent-engineering-for-coding-agents.github.io/book/). The book covers spec-driven development, agent instructions, and quality verification in production-grade work.
-
-### How he works
-
-There is a consistent thread running from a ten-year-old extending his teacher's Turtle program without permission, to stepping up when Robocode was abandoned, to spending twelve years rebuilding a game engine from scratch because the architecture was wrong: Flemming does not accept the status quo when he can see a better way. He will go far to remove whatever stands in the way of working faster, more freely, and more effectively.
-
-This applies to code, to tools, and to process. If requirements come from above, he will counter-demand that the process be lean and that it actually deliver value. He has no patience for bureaucracy that exists to satisfy a checklist rather than solve a real problem. DRY. KISS. Small is better. If it does not contribute value, cut it.
-
-He believes in Open Source as a conviction, not a career signal. Code should be open.
-
-He has been a recreational runner since 2012, typically running several times a week. Running is where he thinks, reflects, and gets his best ideas. The day job rarely allows that kind of headspace. He lives in a small city near Aalborg in Northern Jutland, Denmark, with his partner. He is a father of four.
-
----
-
-*Links:*
-- [Intent Engineering for Coding Agents](https://intent-engineering-for-coding-agents.github.io/book/)
-- [Plain Text as Code](https://github.com/Plain-Text-as-Code)
-- [.principles](https://github.com/dot-principles)
-- [Architecture as Code example](https://github.com/flemming-n-larsen/architecture-as-code-example)
-- [Architecture as Code blog](https://architecture-as-code.hashnode.dev/)
-- [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale)
-- [Book of Robocode](https://book.robocode.dev/)
+I live near Aalborg in northern Denmark with my partner. I'm a father of four and a regular runner. Some of my best ideas come to me a few kilometres into a run.
