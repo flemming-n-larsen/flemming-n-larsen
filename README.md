@@ -12,9 +12,7 @@ A pull request can pass every test and still solve the wrong problem. When a cod
 
 That's the problem behind my work on **intent engineering**. I want a reviewer to be able to trace a change back to the original request, see which decisions shaped it, and check what evidence we have that it works.
 
-- [Cliewen](https://github.com/cliewen/cliewen) gives developers and coding agents a shared project memory. The next person or agent can pick up a decision and its rationale long after the conversation has ended.
-- [Cliewen for OpenSpec](https://github.com/cliewen-openspec/cliewen-openspec) brings those ideas into spec-driven development through configurable OpenSpec schemas.
-- [.principles](https://github.com/dot-principles) lets teams tell coding agents which engineering principles matter in a particular project.
+I'm developing OpenSpec schemas that keep specifications, decisions and their rationale together in the repository. That way, the next developer or coding agent can see why a choice was made long after the original conversation has ended.
 
 I'm also experimenting with automated pull request reviews. Two questions I want a reviewer to ask are *“What did we agree to that the code leaves out?”* and *“What did the code change that nobody asked for?”*
 
