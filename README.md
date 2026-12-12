@@ -38,11 +38,11 @@ My answer was [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale
 
 ## Plain Text as Code
 
-I keep documentation in version control alongside the code so anyone looking at an earlier release can see the design decisions that shaped it.
+I wrote [*The Plain Text as Code Manifest*](https://github.com/Plain-Text-as-Code) to explain why I keep specifications, diagrams and design decisions as plain text alongside the code. That way, developers and AI agents can read the same files and trace how the design evolved.
 
 On Tank Royale, I use architecture decision records to capture why I made a choice, Structurizr DSL for C4 diagrams, and Mermaid for domain models. A change to the design can be reviewed in the same pull request as the implementation. A coding agent can read the reasoning behind an old decision before proposing a new one.
 
-I've written about this approach in [Plain Text as Code](https://github.com/Plain-Text-as-Code) and on my [Architecture as Code blog](https://architecture-as-code.hashnode.dev/). There's also a [working example](https://github.com/flemming-n-larsen/architecture-as-code-example).
+I write about this approach on my [Architecture as Code blog](https://architecture-as-code.hashnode.dev/). There's also a [working example](https://github.com/flemming-n-larsen/architecture-as-code-example).
 
 ## Where it started
 
