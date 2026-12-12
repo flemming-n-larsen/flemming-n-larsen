@@ -4,7 +4,7 @@
 
 I've been programming since 1986. Today I work full-time as an AI developer, and I spend much of my spare time on AI development in my own open source projects. I build tools and workflows that help coding agents understand what we're trying to achieve and verify that the software they produce does what we asked for.
 
-I created [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale), have led development of [Robocode](https://github.com/robo-code/robocode) since 2006, and wrote [*Intent Engineering for Coding Agents*](https://intent-engineering-for-coding-agents.github.io/book/).
+I created [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale) and have led development of [Robocode](https://github.com/robo-code/robocode) since 2006. In 2026, I wrote [*Intent Engineering for Coding Agents*](https://intent-engineering-for-coding-agents.github.io/book/).
 
 ## What I'm working on
 
