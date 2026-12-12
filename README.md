@@ -38,7 +38,7 @@ My answer was [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale
 
 ## Plain Text as Code
 
-Watching the Robocode community wiki slowly decay shaped how I document software. I want the knowledge needed to understand a system to live in version control alongside the code.
+I keep documentation in version control alongside the code so anyone looking at an earlier release can see the design decisions that shaped it.
 
 On Tank Royale, I use architecture decision records to capture why I made a choice, Structurizr DSL for C4 diagrams, and Mermaid for domain models. A change to the design can be reviewed in the same pull request as the implementation. A coding agent can read the reasoning behind an old decision before proposing a new one.
 
