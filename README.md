@@ -4,7 +4,7 @@
 
 I've been programming since 1986. Today I work full-time as an AI developer, and I spend much of my spare time on AI development in my own open source projects. I build tools and workflows that help coding agents understand what we're trying to achieve and verify that the software they produce does what we asked for.
 
-I created [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale) and have led development of [Robocode](https://github.com/robo-code/robocode) since 2006. In 2026, I wrote [*Intent Engineering for Coding Agents*](https://intent-engineering-for-coding-agents.github.io/book/).
+I created [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale) and have led development of [Robocode](https://github.com/robo-code/robocode) since 2006.
 
 ## What I'm working on
 
@@ -18,6 +18,14 @@ I'm also experimenting with automated pull request reviews. Two questions I want
 
 My longer-term goal is an **autonomous software factory**. I'm exploring how far a change can travel from a request to a verified release on its own, and how to recognise when an agent needs to stop and ask a human for a decision. As an engineer, I remain accountable for what I ship.
 
+## Books
+
+**[*Intent Engineering for Coding Agents*](https://intent-engineering-for-coding-agents.github.io/book/) (2026)**  
+How to turn a request into a specification, give a coding agent the context it needs, and verify that the result matches the original intent.
+
+**[*The Book of Robocode*](https://book.robocode.dev/) (started in 2025)**  
+I started this guide to bring together two decades of knowledge scattered across the community wiki and forums. It covers both Robocode and Robocode Tank Royale, from the physics of the arena to competitive strategy.
+
 ## Robocode
 
 In Robocode, you write the AI for a robot tank and watch it compete against other people's code. Mathew Nelson created the game at IBM in 2001. I took over as lead developer in 2006 and have maintained it in my spare time ever since.
@@ -27,8 +35,6 @@ Maintaining a game with an active tournament community teaches you a lot about b
 In 2010, I started working on a question of my own. **What would Robocode look like if you could write a bot in practically any language?**
 
 My answer was [Robocode Tank Royale](https://github.com/robocode-dev/tank-royale). A WebSocket protocol separates the game server from the bots, so they can run in different languages and on different platforms. I worked on it privately for twelve years before making it public in 2022.
-
-I also wrote [*The Book of Robocode*](https://book.robocode.dev/) to give both games a guide I could maintain alongside their development.
 
 ## Plain Text as Code
 
